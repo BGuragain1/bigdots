@@ -23,6 +23,8 @@ return {
                 },
             })
             local builtin = require("telescope.builtin")
+
+            vim.keymap.set("n", "<leader>fhist", builtin.search_history, { desc = "Search history" })
             vim.keymap.set('n', '<leader><leader>', function()
                 require('telescope.builtin').find_files({ hidden = true })
             end, { desc = "Find files (including hidden)" })

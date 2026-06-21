@@ -4,8 +4,8 @@ return {
 	opts = {
 		hide_target_hack = true,
 		cursor_color = "#00bfff",
-		stiffness = 0.6,
-		trailing_stiffness = 0.15,
+		stiffness = 0.7,
+		trailing_stiffness = 0.2,
 		trailing_exponent = 3,
 		gamma = 1.1,
 	},
